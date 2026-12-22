@@ -86,8 +86,6 @@ const abhay = {
 - Working with React Native and TypeScript.
 - Integrating APIs, authentication, notifications, and Firebase.
 
-🔗 [View Project](https://github.com/abhyutthanamdigital/vidyalayameta-mobile-app)
-
 ### 2. Frontend Portfolio
 **Personal Developer Portfolio**
 
